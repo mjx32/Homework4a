@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Homework 4"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: Homework3-1.qmd
+        text: Homework 3
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+

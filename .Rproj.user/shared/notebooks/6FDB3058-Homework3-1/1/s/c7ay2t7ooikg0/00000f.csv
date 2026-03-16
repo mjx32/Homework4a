@@ -1,0 +1,6 @@
+"0","longdata <- widedata %>%"
+"0","  pivot_longer("
+"0","    cols = -c(COCODE, YEAR, COMPANY_NAME, COMPANY_TYPE_DESC),"
+"0","    names_to = ""name"","
+"0","    values_to = ""value"""
+"0","  )"

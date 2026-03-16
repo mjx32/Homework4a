@@ -1,0 +1,7 @@
+"0","widedata <- widedata %>%"
+"0","  mutate("
+"0","    bondRatio  = Bonds / Total,"
+"0","    stockRatio = Stocks_Com / Total,"
+"0","    YEAR = as.factor(YEAR),"
+"0","    COMPANY_TYPE_DESC = as.factor(COMPANY_TYPE_DESC)"
+"0","  )"

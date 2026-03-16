@@ -1,0 +1,6 @@
+"0","widedata <- longdata %>%"
+"0","  pivot_wider("
+"0","    names_from = LINE,"
+"0","    values_from = CURRENT_YEAR"
+"0","  ) %>%"
+"0","  filter(!is.na(Total), Total > 0)"
